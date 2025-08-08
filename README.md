@@ -128,6 +128,3 @@ Hi, I'm **Priyanshu Priyadarshi**—a data analysis enthusiast passionate about 
 ---
 
 
-##  License
-
-This project is available under the [MIT License](LICENSE).
